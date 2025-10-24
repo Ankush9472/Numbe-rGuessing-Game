@@ -48,6 +48,15 @@ public class number_Guessing_Game {
                 isGuessed=true;
                 break;
             }
+            else if(secretNumber<userGuess)
+            {
+                System.out.println("Incorrect! The number is less than " + userGuess);
+            }
+
+            else if(secretNumber>userGuess)
+            {
+                System.out.println("Incorrect! The number is Greater than " + userGuess);
+            }
             else{
                 System.out.println("You guessed the wrong number");
             }
@@ -61,3 +70,4 @@ public class number_Guessing_Game {
 
     }
 }
+
